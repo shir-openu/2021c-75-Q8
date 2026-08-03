@@ -1,4 +1,11 @@
 <!DOCTYPE html>
+<!--
+  Corrected 3 August 2026 from Dafi's notes in "Presentation1 עם הערות דפי.pdf".
+  Previous version preserved as: index_OLD.html
+  Full path: D:\Dropbox\ODE\אתר_הקורס_שידרוג\כרך ג\GITHUB_PROJECTS\2025c-75\2021c-75-Q8\index_OLD.html
+  Changes: geresh removed after a single letter in part/step headings x9
+-->
+
 <html lang="he" dir="rtl">
 <head>
     <meta charset="UTF-8">
@@ -681,12 +688,12 @@
         <h2>השאלה</h2>
         <div class="problem-math">
             <div class="equation-system">
-                <div style="direction: rtl; margin-bottom: 10px;"><strong>חלק א'</strong> - מצאו פתרון של המערכת ההומוגנית שאחד מרכיביו הוא t<sup>&alpha;</sup>:</div>
+                <div style="direction: rtl; margin-bottom: 10px;"><strong>חלק א</strong> - מצאו פתרון של המערכת ההומוגנית שאחד מרכיביו הוא t<sup>&alpha;</sup>:</div>
                 <div style="line-height: 2.2;">
                     dx/dt = (3/t)x &minus; 4ty<br>
                     dy/dt = (1/t<sup>3</sup>)x + (5/t)y
                 </div>
-                <div style="direction: rtl; margin-top: 15px; margin-bottom: 10px;"><strong>חלק ב'</strong> - בעזרת הפתרון שמצאתם, מצאו את כל הפתרונות של:</div>
+                <div style="direction: rtl; margin-top: 15px; margin-bottom: 10px;"><strong>חלק ב</strong> - בעזרת הפתרון שמצאתם, מצאו את כל הפתרונות של:</div>
                 <div style="line-height: 2.2;">
                     dx/dt = (3/t)x &minus; 4ty + 5t<sup>3</sup><br>
                     dy/dt = (1/t<sup>3</sup>)x + (5/t)y &minus; 4t
@@ -1120,14 +1127,14 @@
             <h2>פתרון שלב 1 - פתרון הומוגני בעזרת ניחוש חזקה</h2>
 
             <div class="solution-step">
-                <div class="label">שלב א': ניחוש צורת הפתרון</div>
+                <div class="label">שלב א: ניחוש צורת הפתרון</div>
                 <div class="math" style="direction: ltr; text-align: center; font-family: 'Times New Roman', serif; font-size: 1.05rem; line-height: 1.8;">
                     x = at<sup>&alpha;</sup>, &nbsp; y = bt<sup>&beta;</sup>
                 </div>
             </div>
 
             <div class="solution-step">
-                <div class="label">שלב ב': הצבה במשוואה הראשונה</div>
+                <div class="label">שלב ב: הצבה במשוואה הראשונה</div>
                 <div class="math" style="direction: ltr; text-align: center; font-family: 'Times New Roman', serif; font-size: 1.05rem; line-height: 1.8;">
                     &alpha;at<sup>&alpha;&minus;1</sup> = (3/t)(at<sup>&alpha;</sup>) &minus; 4t(bt<sup>&beta;</sup>)<br>
                     &alpha;at<sup>&alpha;&minus;1</sup> = 3at<sup>&alpha;&minus;1</sup> &minus; 4bt<sup>&beta;+1</sup><br>
@@ -1136,7 +1143,7 @@
             </div>
 
             <div class="solution-step">
-                <div class="label">שלב ג': הצבה במשוואה השנייה (אימות)</div>
+                <div class="label">שלב ג: הצבה במשוואה השנייה (אימות)</div>
                 <div class="math" style="direction: ltr; text-align: center; font-family: 'Times New Roman', serif; font-size: 1.05rem; line-height: 1.8;">
                     &beta;bt<sup>&beta;&minus;1</sup> = (1/t<sup>3</sup>)(at<sup>&alpha;</sup>) + (5/t)(bt<sup>&beta;</sup>)<br>
                     Need: &alpha; &minus; 3 = &beta; &minus; 1, so &alpha; = &beta; + 2 &#10003;
@@ -1144,7 +1151,7 @@
             </div>
 
             <div class="solution-step">
-                <div class="label">שלב ד': בחירת &beta; = 3, &alpha; = 5</div>
+                <div class="label">שלב ד: בחירת &beta; = 3, &alpha; = 5</div>
                 <div class="math" style="direction: ltr; text-align: center; font-family: 'Times New Roman', serif; font-size: 1.05rem; line-height: 1.8;">
                     From eq 1: 5a = 3a &minus; 4b &rArr; 2a = &minus;4b &rArr; a = &minus;2b<br>
                     From eq 2: 3b = a + 5b &rArr; a = &minus;2b &#10003;<br>
@@ -1168,14 +1175,14 @@
             <h2 style="color: var(--orange);">פתרון שלב 2 - החלפת משתנים (הורדת סדר)</h2>
 
             <div class="solution-step">
-                <div class="label">שלב א': הגדרת ההחלפה</div>
+                <div class="label">שלב א: הגדרת ההחלפה</div>
                 <div class="math" style="direction: ltr; text-align: center; font-family: 'Times New Roman', serif; font-size: 1.05rem; line-height: 1.8;">
                     x = &xi; &minus; 2t<sup>5</sup>&eta;, &nbsp; y = t<sup>3</sup>&eta;
                 </div>
             </div>
 
             <div class="solution-step">
-                <div class="label">שלב ב': גזירה באמצעות כלל המכפלה</div>
+                <div class="label">שלב ב: גזירה באמצעות כלל המכפלה</div>
                 <div class="math" style="direction: ltr; text-align: center; font-family: 'Times New Roman', serif; font-size: 1rem; line-height: 1.8;">
                     dx/dt = d&xi;/dt &minus; 10t<sup>4</sup>&eta; &minus; 2t<sup>5</sup>(d&eta;/dt)<br>
                     dy/dt = 3t<sup>2</sup>&eta; + t<sup>3</sup>(d&eta;/dt)
@@ -1183,7 +1190,7 @@
             </div>
 
             <div class="solution-step">
-                <div class="label">שלב ג': הצבה במערכת ופישוט</div>
+                <div class="label">שלב ג: הצבה במערכת ופישוט</div>
                 <div class="math" style="direction: rtl; text-align: center; font-size: 1rem; line-height: 1.8;">
                     אחרי הצבה וצמצום האיברים ההומוגניים (שמתבטלים בזכות הפתרון ההומוגני),<br>
                     מתקבלות שתי משוואות סקלריות נפרדות
